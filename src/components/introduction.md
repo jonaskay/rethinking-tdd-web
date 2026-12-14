@@ -34,3 +34,5 @@ Integration-only testing will result in test suites that run slowly and require 
 * Many features are, deep down, the same thing with a different coat of paint. This means there are also testing strategies that you can and should learn to move through those features quickly and reliably.
 * Most codebases end up with more than just one test suite for unit tests and another for integration tests. There are certain types of tests that we can and cannot include in each of those suites to keep things manageable. To know how to guide our agents, we need to know how to think about testing layers.
 * Code produced by agents isn't always as clean as we hope, or we might realize that we need to extract patterns from the existing code. By moving from scenario to scenario, we have a way to see what's happening in our codebase even when we don't write the code ourselves.
+
+---
