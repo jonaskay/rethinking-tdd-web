@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 
+import Foreword from "../components/foreword.md";
 import Introduction from "../components/introduction.md";
 import Layout from "../layouts/layout.astro";
 
@@ -9,5 +10,17 @@ import Layout from "../layouts/layout.astro";
 ---
 
 <Layout>
-	<Introduction />
+	<div class="prose prose-invert prose-h1:text-center prose-h1:font-normal font-serif prose-h2:text-center prose-h2:font-normal prose-h2:font-serif prose-h3:font-normal mx-auto px-8 py-16">
+		<h1 class="text-4xl">Rethinking TDD</h1>
+		<p class="text-center font-sans">
+			Book about Test-Driven Development in the agentic age.
+		</p>
+		<Foreword />
+		<hr />
+	</div>
+	<div class="prose prose-invert prose-h1:font-normal prose-h2:font-normal prose-h3:font-normal mx-auto px-8 pb-16">
+		<h1>Why rethink TDD?</h1>
+		<Introduction />
+		<p class="text-center">© 2026 Joonas Kykkänen</p>
+	</div>
 </Layout>

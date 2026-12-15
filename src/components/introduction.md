@@ -15,7 +15,7 @@ Requirements written in natural language do not require programming knowledge bu
 
 TDD with agents takes a bit of thought: if we let the agent generate tests for us, we end up with a lot of them, and many of them might not validate anything of importance. This means we need to read through all of them to trust them, and there is plenty to read. If we write the tests ourselves, everything works great until we hit the level of unit tests, where we struggle to delegate meaningful amounts of work to agents. After all, once you have written a unit test for a function, how much faster would it be to prompt an agent to implement it rather than just write the necessary code yourself?
 
-## How do we reorient ourselves?
+## How to move forward?
 
 ### Scenario and requirements catalogs
 
